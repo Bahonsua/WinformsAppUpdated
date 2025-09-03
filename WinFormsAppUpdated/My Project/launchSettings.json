@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "WinFormsAppUpdated": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}

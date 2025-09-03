@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form7.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form7.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form7.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form7.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form6.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form6.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form8.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form8.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form8.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form8.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form9.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form9.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form9.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form9.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\form6.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\form6.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|c:\\users\\acer\\source\\repos\\winformsappupdated\\winformsappupdated\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4A2FD99C-3F5B-48A5-BCD8-F986924B26B1}|WinFormsAppUpdated\\WinFormsAppUpdated.vbproj|solutionrelative:winformsappupdated\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 177,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form2.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form2.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form2.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form2.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-20T04:36:12.937Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form9.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form9.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form9.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form9.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form9.vb",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAewE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-20T04:28:31.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form9.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form9.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form9.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form9.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form9.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-20T04:21:20.036Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form8.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form8.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form8.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form8.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form8.vb",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAAAMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-17T13:13:04.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form8.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form8.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form8.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form8.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form8.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-17T13:08:52.361Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form7.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form7.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form7.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form7.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form7.vb",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAuwJkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-14T12:41:08.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form3.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form3.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form3.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form3.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form3.vb",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAGoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-27T06:38:00.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form5.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form5.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form5.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form5.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form5.vb",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwFAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-25T01:25:28.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form5.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form5.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form5.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form5.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form5.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-24T13:29:18.989Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form6.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form6.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form6.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form6.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form6.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T01:32:38.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form4.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form4.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form4.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form4.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form4.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-04-08T21:56:25.1Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form4.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form4.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form4.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form4.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form4.vb",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-04-08T21:58:50.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form6.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form6.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form6.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form6.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form6.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-04-26T17:46:07.177Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form7.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form7.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form7.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form7.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form7.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-14T12:27:58.348Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form3.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form3.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form3.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form3.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form3.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-20T20:59:52.735Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Module1.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Module1.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Module1.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Module1.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Module1.vb",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-12T02:42:29.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form2.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form2.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form2.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form2.vb",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAewBIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-26T08:14:04.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form1.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form1.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form1.vb",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form1.vb",
+              "ViewState": "AgIAADcAAAAAAAAAAAArwEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-26T08:08:07.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form1.vb",
+              "RelativeDocumentMoniker": "WinFormsAppUpdated\\Form1.vb",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\WinFormsAppUpdated\\WinFormsAppUpdated\\Form1.vb [Design]",
+              "RelativeToolTip": "WinFormsAppUpdated\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-26T07:50:44.367Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
